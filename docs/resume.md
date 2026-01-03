@@ -1,98 +1,57 @@
-# 👨‍💻 **Hussnain Ali — Data Scientist**
-
-📍 **Location:** Lahore, Pakistan  
-📧 **Email:** your.email@example.com  
-🔗 **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-💻 **GitHub:** [github.com/yourusername](https://github.com/yourusername)
+# 👨‍💻 Hussnain Ali  
+📍 Narowal, Pakistan  
+📧 [hussnainaliresearcher@gmail.com](mailto:hussnainaliresearcher@gmail.com)  
+🔗 [LinkedIn](https://www.linkedin.com/in/hussnain-ali-7162b2344/) | [GitHub](https://github.com/Hussnainaliresearcher) | [Portfolio](https://hussnainaliresearcher.github.io/AI_Portfolio/)
 
 ---
 
-## 🎯 **Profile Summary**
-
-Data Scientist with a passion for applying **Machine Learning**, **AI**, and **Data Analysis** to solve real-world problems. Experienced in developing predictive models, natural language processing systems, and AI-driven applications for agriculture and business insights.  
-
-💡 Skilled in transforming raw data into meaningful patterns that support strategic decision-making.  
-
----
-
-## 🧠 **Technical Skills**
-
-| Category | Skills |
-|-----------|--------|
-| **Languages** | Python 🐍, SQL, R |
-| **Libraries / Tools** | Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, Matplotlib, Seaborn |
-| **Data Visualization** | Power BI 📊, Tableau, Plotly |
-| **Databases** | MySQL, PostgreSQL, MongoDB |
-| **Other Tools** | Git, Docker, Jupyter, VS Code |
-| **Deployment** | Streamlit, Flask, FastAPI, AWS EC2 ☁️ |
+## 🧠 Professional Summary  
+AI & Data Science Researcher with 5+ years of teaching experience in Computer Science.  
+Focused on **Artificial Intelligence, Data Science, NLP, and Geospatial AI**.  
+Developed an **AI-powered RAG-based chatbot** that provides region-specific organic farming guidance using **GPT-4, LangChain, FAISS, and GeoPandas** — achieving a **4.6/5 expert evaluation** by the Pakistan Organic Association.  
+Passionate about building intelligent, sustainable, and data-driven solutions that create real-world impact.  
 
 ---
 
-## 🧩 **Projects**
-
-### 🌾 **RAG-based Chatbot for Organic Farming Guidance**
-- Built an AI-powered chatbot using **Retrieval-Augmented Generation (RAG)** architecture.  
-- Integrated **LangChain** and **OpenAI models** to provide organic farming recommendations.  
-- Deployed via **Streamlit Community Cloud**.  
-🔗 *GitHub:* [github.com/yourusername/organic-farming-chatbot](#)
+## 🎓 Education  
+**Master of Science in Computer Science**  
+*Virtual University of Pakistan*  
+*(Thesis: AI-Powered Chatbot for Organic Farming Using Retrieval-Augmented Generation)*  
 
 ---
 
-### 🧮 **Customer Churn Prediction**
-- Designed ML models using **Random Forest** and **XGBoost** to predict churn.  
-- Achieved **92% accuracy** on test data.  
-- Visualized key customer behavior metrics using **Power BI dashboards**.  
+## 🧩 Technical Skills  
+💻 **Programming:** Python, SQL  
+🧠 **AI & ML:** Machine Learning, Deep Learning, Model Evaluation, PyTorch, scikit-learn  
+🗣️ **NLP & LLMs:** GPT-4, LangChain, RAG, Hugging Face Transformers  
+🌍 **Geospatial AI:** QGIS, GeoPandas, Shapely, Spatial Data Analysis  
+🗃️ **Databases:** FAISS, PostgreSQL/PostGIS  
+🧰 **Tools & Platforms:** Git/GitHub, Streamlit, Jupyter, Docker, Google Colab  
+🧾 **Other:** Research Writing, Problem Solving, Teaching & Mentorship  
 
 ---
 
-### 🧬 **Health Data Analysis**
-- Cleaned and analyzed medical data using **Pandas & NumPy**.  
-- Applied **clustering algorithms** for patient segmentation.  
+## 🚀 Featured Project  
+### 🌿 AI-Powered RAG Chatbot for Organic Farming Guidance  
+🔗 [Live Demo](https://ai-chatbot-for-organic-farming.streamlit.app/)  
+- Built an intelligent chatbot that uses **RAG architecture** to offer personalized, region-specific organic farming advice.  
+- Combined **geospatial data**, **LLM technology**, and **local knowledge bases** for accurate responses.  
+- Recognized for innovation and practical application in sustainable agriculture.  
 
 ---
 
-## 🎓 **Education**
-
-🎓 **MS in Computer Science** — *Virtual University of Pakistan*  
-🗓️ 2021 – Present  
-
-🎓 **BS in Computer Science** — *[Your Previous University]*  
-🗓️ 2017 – 2021  
-
----
-
-## 💼 **Experience**
-
-### 🔹 **Data Science Intern — XYZ Company**
-📆 *June 2023 – Dec 2023*  
-- Assisted in developing predictive models for business insights.  
-- Automated data preprocessing pipelines using Python.  
-
-### 🔹 **Freelance AI Developer**
-📆 *Jan 2024 – Present*  
-- Built Streamlit-based AI dashboards and NLP apps for clients.  
+## 🌱 Research Interests  
+- Artificial Intelligence & Data Science  
+- Natural Language Processing & LLMs  
+- Geospatial Intelligence (GeoAI)  
+- Sustainable & Smart Agriculture  
+- Retrieval-Augmented Generation (RAG) Systems  
 
 ---
 
-## 🏅 **Certifications**
-
-- 📘 *Machine Learning with Python* — Coursera  
-- 📊 *Data Analytics Professional Certificate* — Google  
-- 🤖 *Deep Learning Specialization* — Andrew Ng  
+## 🏏 Hobbies  
+🏏 Playing cricket and 🏸 badminton — passionate and skilled in both.  
 
 ---
 
-## 🌟 **Soft Skills**
-
-💬 Communication 🧩 Problem-Solving ⚙️ Critical Thinking 🤝 Team Collaboration 📈 Continuous Learning  
-
----
-
-## 📫 **Contact Me**
-
-📧 your.email@example.com  
-🌐 [Portfolio Website](https://your-portfolio-link.com)
-
----
-
-> _“Turning data into actionable intelligence with the power of AI.”_
+⭐ *“Bridging AI and Agriculture to build a smarter and sustainable future.”*

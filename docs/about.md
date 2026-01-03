@@ -1,75 +1,40 @@
-# 👋 **About Me**
 
-Hey there! I'm **Hussnain Ali**, a passionate **Data Scientist** 🧠 from Pakistan 🇵🇰 with a deep interest in applying **Artificial Intelligence (AI)** and **Machine Learning (ML)** to solve real-world challenges — especially in **agriculture**, **health**, and **business analytics** 🌾📊💼.
 
----
+# 👨‍💻 About Me  
 
-## 🚀 **My Mission**
+AI & Data Science Researcher with over **5 years of teaching experience** in Computer Science.  
+I specialize in **Artificial Intelligence, Data Science, NLP, and Geospatial AI**, with a focus on creating **sustainable, data-driven applications**.
 
-To harness the power of **data and AI** to create intelligent systems that make decision-making smarter, faster, and more sustainable.  
-I believe in transforming raw data into **actionable insights** that drive innovation and impact.
+I developed an **AI-powered RAG-based chatbot** that provides **region-specific organic farming guidance** using **GPT-4, LangChain, FAISS, and GeoPandas**, achieving a **4.6/5 expert evaluation** by the *Pakistan Organic Association*.  
 
-> _“Data is not just numbers — it’s the story of reality waiting to be understood.”_
+I’m passionate about combining **AI, data analytics, and sustainability** to address real-world challenges — especially in **smart and sustainable agriculture**.
 
 ---
 
-## 💡 **What I Do**
-
-- 🤖 Build and train **Machine Learning** models for prediction, classification, and clustering  
-- 🧩 Design **AI-driven applications** using tools like **LangChain**, **OpenAI**, and **Streamlit**  
-- 🗂️ Perform **data preprocessing** and **feature engineering** for model optimization  
-- 📊 Create interactive **data visualizations** using **Power BI**, **Tableau**, and **Plotly**  
-- 🧠 Research and experiment with **NLP**, **Deep Learning**, and **Computer Vision**
+### 🎓 Education  
+**Master of Science in Computer Science**  
+*Virtual University of Pakistan*  
+*(Thesis: AI-Powered Chatbot for Organic Farming Using Retrieval-Augmented Generation)*  
 
 ---
 
-## 🛠️ **Tech Stack**
-
-| Category | Tools / Skills |
-|-----------|----------------|
-| **Languages** | Python 🐍, SQL, R |
-| **ML / AI** | TensorFlow, PyTorch, Scikit-learn, LangChain |
-| **Visualization** | Matplotlib, Seaborn, Plotly, Power BI |
-| **Data Engineering** | Pandas, NumPy, SQL Databases |
-| **Web & Deployment** | Streamlit, Flask, FastAPI, GitHub, Docker |
-| **Cloud** | AWS ☁️, Google Colab |
+### 💡 Core Expertise  
+- 🤖 **AI & ML:** Machine Learning, Deep Learning, Model Evaluation  
+- 🗣️ **NLP & LLMs:** GPT-4, LangChain, RAG, Transformers  
+- 🌍 **Geospatial AI:** QGIS, GeoPandas, Spatial Data Analysis  
+- 💻 **Programming & Tools:** Python, SQL, GitHub, Streamlit, Docker  
 
 ---
 
-## 🌱 **Current Focus**
-
-- Building **AI-powered chatbots** and **RAG systems** for agricultural data 🌾  
-- Exploring **Generative AI** for education and environmental sustainability  
-- Learning more about **MLOps** and model deployment pipelines ⚙️  
-
----
-
-## 🧭 **My Values**
-
-💬 **Clarity** – Communicate insights that anyone can understand  
-🎯 **Purpose** – Every model should solve a meaningful problem  
-🤝 **Collaboration** – Work with people who share curiosity and empathy  
-📈 **Growth** – Learn something new every single day  
+### 🌱 Research Interests  
+- Artificial Intelligence & Data Science  
+- Natural Language Processing  
+- Geospatial Intelligence (GeoAI)  
+- Sustainable Agriculture  
+- RAG-based AI Systems  
 
 ---
 
-## 🏆 **Beyond the Code**
-
-When I’m not training models or cleaning datasets, you’ll probably find me:
-- 📚 Reading about AI ethics or sustainability  
-- ☕ Enjoying coffee while exploring new ML papers  
-- 🎧 Listening to podcasts on tech innovation  
-- 🌍 Contributing to open-source AI projects  
-
----
-
-## 📫 **Let’s Connect**
-
-📧 Email: your.email@example.com  
-🔗 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-💻 GitHub: [github.com/yourusername](https://github.com/yourusername)  
-🌐 Portfolio: [your-portfolio-link.com](https://your-portfolio-link.com)
-
----
-
-> _"Turning complex data into clear insights — one model at a time."_ ✨
+⭐ *“Bridging AI and Agriculture to build a smarter and sustainable future.”*
+-left:20px; margin-bottom:10px;">
+</div>
