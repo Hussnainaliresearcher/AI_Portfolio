@@ -1,168 +1,132 @@
-<style>
-/* 🌐 Responsive Layout for AI Portfolio */
-.portfolio-container {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 20px;
-  min-height: 90vh;
-}
+---
+hide:
+  - navigation
+  - toc
+---
 
-/* 🧠 Left Content */
-.portfolio-text {
-  flex: 1;
-  padding-right: 30px;
-  min-width: 280px;
-}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-/* 🖼️ Right Image */
-.portfolio-image {
-  flex: 0 0 220px;
-  text-align: right;
-  position: sticky;
-  top: 0;
-  min-width: 180px;
-}
+<div class="geo-hero">
+  <div class="geo-hero-text">
+    <span class="geo-status-pill">Open to Funded PhD Positions (Europe & UK) · ORCID: 0009-0000-6113-1651</span><br>
+    <h1>Hussnain Ali</h1>
+    <div class="geo-subtitle">GeoAI & Earth Observation Researcher (MSCS) · Multi-Sensor Satellite Remote Sensing · Spatial & Legal RAG</div>
+    <p>
+      I design and deploy end-to-end <strong>Geospatial AI</strong> and <strong>Satellite Earth Observation</strong> systems for
+      <strong>sustainable agriculture</strong> and <strong>deforestation compliance</strong> — bridging Google Earth Engine
+      (Sentinel-1 SAR, Sentinel-2, NASA SMAP, MODIS), QGIS digitization, grounded RAG architectures, and production cloud engineering.
+    </p>
+    <div class="geo-btn-row">
+      <a class="geo-btn geo-btn-primary" href="projects/"><i class="fa-solid fa-satellite"></i> Explore Research Projects</a>
+      <a class="geo-btn geo-btn-outline" href="resume/"><i class="fa-solid fa-file-lines"></i> Academic CV</a>
+      <a class="geo-btn geo-btn-outline" href="https://www.youtube.com/playlist?list=PLbX9P98o6A1m-nxZt6LSuUJl22zov_a68" target="_blank"><i class="fa-brands fa-youtube"></i> Watch Demos</a>
+    </div>
+  </div>
 
-.portfolio-image img {
-  border-radius: 50%;
-  width: 200px;
-  box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
-  transition: transform 0.3s ease;
-}
+  <div class="geo-hero-photo">
+    <img src="assets/images/profile.jpg" alt="Hussnain Ali — GeoAI Researcher">
+  </div>
+</div>
 
-.portfolio-image img:hover {
-  transform: scale(1.05);
-}
+<div class="geo-metrics">
+  <div class="geo-metric-box">
+    <div class="geo-metric-val">4.6 / 5.0</div>
+    <div class="geo-metric-lbl">POA Expert Panel Certification</div>
+  </div>
+  <div class="geo-metric-box">
+    <div class="geo-metric-val">6+ Sensors</div>
+    <div class="geo-metric-lbl">Sentinel-1/2, SMAP, MODIS, LiDAR, SRTM</div>
+  </div>
+  <div class="geo-metric-box">
+    <div class="geo-metric-val">+111%</div>
+    <div class="geo-metric-lbl">RAGAS Factual Completeness Gain</div>
+  </div>
+  <div class="geo-metric-box">
+    <div class="geo-metric-val">8 Years</div>
+    <div class="geo-metric-lbl">CS Teaching & Academic Leadership</div>
+  </div>
+</div>
 
-/* 📱 Mobile Responsive */
-@media (max-width: 768px) {
-  .portfolio-container {
-    flex-direction: column-reverse;
-    align-items: center;
-    text-align: center;
-  }
+<h2 class="geo-section-heading">Flagship Research & Engineering Systems</h2>
 
-  .portfolio-text {
-    padding-right: 0;
-  }
+<div class="geo-stack">
 
-  .portfolio-image {
-    position: static;
-    text-align: center;
-    margin-bottom: 20px;
-  }
+  <div class="geo-card">
+    <div>
+      <div class="geo-card-tag">01 · Independent GeoAI Platform · 2026</div>
+      <h3>Multi-Sensor GeoAI & Legal RAG Platform for EUDR Compliance</h3>
+      <p>
+        An end-to-end Earth Observation and legal risk-triage platform built to support operational due diligence under the EU Deforestation Regulation (Regulation (EU) 2023/1115). The system cross-verifies 10m weekly Sentinel-1 C-band SAR alerts (RADD) against 30m Hansen GFC optical tree-cover loss, JRC Tropical Moist Forest degradation baselines, ETH Zürich 2020 10m LiDAR canopy height, and 10m Forest Data Partnership CNN commodity models. It pairs satellite verification with a hybrid FAISS Legal RAG engine, 1-click EU TRACES-NT GeoJSON export, and cryptographic SHA-256 QR integrity stamps inside a Dockerized FastAPI, Redis, PostgreSQL, and AWS EC2 architecture.
+      </p>
+      <div class="geo-tags">
+        <span class="geo-tag">Sentinel-1 SAR (RADD)</span>
+        <span class="geo-tag">Google Earth Engine</span>
+        <span class="geo-tag">10m CNN Commodities</span>
+        <span class="geo-tag">FAISS Legal RAG</span>
+        <span class="geo-tag">FastAPI · Docker · AWS</span>
+      </div>
+    </div>
+    <div class="geo-btn-row">
+      <a class="geo-btn geo-btn-primary" href="projects/eudr_geoai/">Full Case Study</a>
+      <a class="geo-btn geo-btn-outline" href="https://www.youtube.com/watch?v=HUVxpAgYKeI" target="_blank"><i class="fa-brands fa-youtube"></i> Watch Demo</a>
+    </div>
+  </div>
 
-  .portfolio-image img {
-    width: 160px;
-  }
-}
+  <div class="geo-card">
+    <div>
+      <div class="geo-card-tag">02 · MSCS Thesis Platform · Certified 4.6 / 5.0</div>
+      <h3>Location-Aware GeoAI, Satellite Farm Insights & Spatial RAG Platform</h3>
+      <p>
+        A full-stack decision-support platform for sustainable organic agriculture across Pakistan's 10 agro-ecological zones. Built by georeferencing and manually digitizing PARC regional vector polygons in QGIS (EPSG:4326) and fusing Google Earth Engine telemetry—10m Sentinel-2 (NDVI, NDMI, 4-band GeoTIFF exports), NASA SMAP Level-4 topsoil moisture, MODIS land surface temperature, and 30m USGS SRTM terrain—with live weather forecasts and a grounded Spatial RAG pipeline. Formally certified at 4.6/5.0 ("Excellent") by a 5-member Pakistan Organic Association panel and validated on RAGAS with 1.000 Context Precision, 1.000 Context Recall, and +111.0% Factual Completeness over a vanilla LLM baseline.
+      </p>
+      <div class="geo-tags">
+        <span class="geo-tag">QGIS · GeoPandas</span>
+        <span class="geo-tag">Sentinel-2 · NASA SMAP L4</span>
+        <span class="geo-tag">Spatial RAG · RAGAS</span>
+        <span class="geo-tag">Streamlit Cloud</span>
+      </div>
+    </div>
+    <div class="geo-btn-row">
+      <a class="geo-btn geo-btn-primary" href="projects/chatbot/">Full Case Study</a>
+      <a class="geo-btn geo-btn-outline" href="https://ai-chat-bot-for-organic-farming.streamlit.app/" target="_blank">Live App</a>
+      <a class="geo-btn geo-btn-outline" href="https://www.youtube.com/watch?v=flic3z-mBps" target="_blank"><i class="fa-brands fa-youtube"></i> Watch Demo</a>
+    </div>
+  </div>
 
-/* 🎨 Brand Colors */
-.fa-github { color: #181717; }
-.fa-linkedin { color: #0A66C2; }
-.fa-kaggle { color: #20BEFF; }
-.fa-facebook { color: #1877F2; }
-.fa-youtube { color: #FF0000; }
+  <div class="geo-card">
+    <div>
+      <div class="geo-card-tag">03 · Applied Machine Learning · 2026</div>
+      <h3>Interactive AutoML & Exploratory Data Analysis Studio</h3>
+      <p>
+        A self-service machine learning web application enabling researchers and analysts to upload custom tabular datasets, execute automated Exploratory Data Analysis (EDA), train and benchmark multiple supervised learning algorithms side-by-side, inspect comparative performance metrics, and export trained model results directly from the browser.
+      </p>
+      <div class="geo-tags">
+        <span class="geo-tag">Python</span>
+        <span class="geo-tag">Automated EDA</span>
+        <span class="geo-tag">Scikit-Learn</span>
+        <span class="geo-tag">Model Evaluation</span>
+      </div>
+    </div>
+    <div class="geo-btn-row">
+      <a class="geo-btn geo-btn-primary" href="projects/automl_studio/">View Overview</a>
+    </div>
+  </div>
 
-/* 🔗 Social Links Layout (EXPLICIT TWO COLUMNS) */
-.social-container {
-  display: flex;
-  gap: 40px;
-}
+</div>
 
-.social-column {
-  list-style: none;
-  padding-left: 0;
-}
+<h2 class="geo-section-heading">Doctoral Research Vision</h2>
 
-.social-column li {
-  font-size: 1.05rem;
-  margin-bottom: 12px;
-}
-
-.social-column li i {
-  font-size: 1.3rem;
-  margin-right: 10px;
-  vertical-align: middle;
-}
-
-.social-column li a {
-  text-decoration: none;
-}
-
-/* 📱 Stack columns on mobile */
-@media (max-width: 480px) {
-  .social-container {
-    flex-direction: column;
-    align-items: center;
-  }
-}
-
-</style>
-
-<!-- Font Awesome CDN -->
-<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-/>
-
-<div class="portfolio-container">
-
-<!-- Left Side Content -->
-<div class="portfolio-text">
-
-<h1>👋 Hi, I'm <strong>Hussnain Ali</strong></h1>
-<h3>🧬 Data Scientist | 🤖 AI Developer | 🌱 Researcher in Sustainable Agriculture</h3>
-
-<p>
-Welcome to my <strong>AI Portfolio</strong> — where technology meets sustainability.<br>
-I design and develop intelligent systems using <strong>Machine Learning</strong>, <strong>Data Science</strong>, and <strong>Generative AI</strong> to create data-driven solutions that make a real-world impact.
+<p class="geo-justify">
+  My doctoral research investigates how <strong>uncertainty-aware Geospatial AI</strong> and <strong>multi-sensor SAR/optical fusion</strong> can overcome operational blind spots in smallholder agriculture and forest monitoring — including persistent tropical cloud cover, primary humid forest mask boundaries, shaded smallholder agroforestry ambiguity, and physics-informed satellite soil moisture forecasting for climate-resilient farming.
 </p>
 
-<p>✨ 
-🚀 <strong>Passionate about:</strong> Building models that learn from data and improve lives.</p>
+<h2 class="geo-section-heading">Academic & Developer Profiles</h2>
 
-<hr>
-
-<h3>🔗 Quick Links</h3>
-
-<div class="social-container">
-
-  <!-- Column 1 -->
-  <ul class="social-column">
-    <li><i class="fa-brands fa-github"></i>
-      <a href="https://github.com/Hussnainaliresearcher" target="_blank"><strong>GitHub</strong></a>
-    </li>
-
-    <li><i class="fa-brands fa-linkedin"></i>
-      <a href="https://www.linkedin.com/in/hussnain-ali-7162b2344/" target="_blank"><strong>LinkedIn</strong></a>
-    </li>
-
-    <li><i class="fa-brands fa-kaggle"></i>
-      <a href="https://www.kaggle.com/hussnainali92" target="_blank"><strong>Kaggle</strong></a>
-    </li>
-  </ul>
-
-  <!-- Column 2 -->
-  <ul class="social-column">
-    <li><i class="fa-brands fa-facebook"></i>
-      <a href="https://www.facebook.com/profile.php?id=61565773621321" target="_blank"><strong>Facebook</strong></a>
-    </li>
-
-    <li><i class="fa-brands fa-youtube"></i>
-      <a href="https://www.youtube.com/@HussnainAliReasearcher" target="_blank"><strong>YouTube</strong></a>
-    </li>
-  </ul>
-
-</div>
-
-</div>
-
-<!-- Right Side Image -->
-<div class="portfolio-image">
-  <img src="assets/images/profile.png" alt="My Photo">
-</div>
-
+<div class="geo-social-bar">
+  <a class="geo-social-chip" href="https://orcid.org/0009-0000-6113-1651" target="_blank"><i class="fa-brands fa-orcid" style="color:#A6CE39;"></i> ORCID</a>
+  <a class="geo-social-chip" href="https://github.com/Hussnainaliresearcher" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+  <a class="geo-social-chip" href="https://www.linkedin.com/in/hussnain-ali-7162b2344/" target="_blank"><i class="fa-brands fa-linkedin" style="color:#0A66C2;"></i> LinkedIn</a>
+  <a class="geo-social-chip" href="https://www.youtube.com/playlist?list=PLbX9P98o6A1m-nxZt6LSuUJl22zov_a68" target="_blank"><i class="fa-brands fa-youtube" style="color:#FF0000;"></i> Demo Playlist</a>
+  <a class="geo-social-chip" href="https://www.kaggle.com/hussnainali92" target="_blank"><i class="fa-brands fa-kaggle" style="color:#20BEFF;"></i> Kaggle</a>
+  <a class="geo-social-chip" href="mailto:hussnainaliresearcher@gmail.com"><i class="fa-solid fa-envelope" style="color:#0d9488;"></i> Email</a>
 </div>
