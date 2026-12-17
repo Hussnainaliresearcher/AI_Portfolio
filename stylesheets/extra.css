@@ -9,6 +9,7 @@
   --geo-heading-secondary: #0369a1;
   --geo-name-gradient: linear-gradient(135deg, #0f766e 0%, #0284c7 100%);
   --geo-accent-soft: rgba(13, 148, 136, 0.11);
+  --geo-preprint-bg: linear-gradient(135deg, rgba(13, 148, 136, 0.09) 0%, rgba(2, 132, 199, 0.07) 100%);
   --geo-border: rgba(128, 128, 128, 0.22);
   --geo-surface: rgba(128, 128, 128, 0.055);
 }
@@ -19,6 +20,7 @@
   --geo-heading-secondary: #38bdf8;
   --geo-name-gradient: linear-gradient(135deg, #2dd4bf 0%, #38bdf8 100%);
   --geo-accent-soft: rgba(45, 212, 191, 0.12);
+  --geo-preprint-bg: linear-gradient(135deg, rgba(20, 184, 166, 0.14) 0%, rgba(56, 189, 248, 0.09) 100%);
   --geo-border: rgba(255, 255, 255, 0.14);
   --geo-surface: rgba(255, 255, 255, 0.04);
 }
@@ -100,7 +102,7 @@
   box-shadow: 0 16px 34px rgba(13, 148, 136, 0.24);
 }
 
-/* Highlighted Section Headings (Landing Page) */
+/* Highlighted Section Headings */
 .geo-section-heading {
   color: var(--geo-heading) !important;
   font-weight: 700 !important;
@@ -115,6 +117,74 @@
   text-align: justify;
   text-justify: inter-word;
   line-height: 1.68;
+}
+
+/* Published Preprint Spotlight Card */
+.geo-preprint-card {
+  background: var(--geo-preprint-bg);
+  border: 1px solid rgba(13, 148, 136, 0.38);
+  border-left: 5px solid var(--geo-accent);
+  border-radius: 12px;
+  padding: 1.45rem 1.65rem;
+  margin: 1.2rem 0 2.2rem 0;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.geo-preprint-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+
+.geo-preprint-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.24rem 0.68rem;
+  border-radius: 999px;
+  background: var(--geo-accent);
+  color: #ffffff;
+}
+
+.geo-doi-pill {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.22rem 0.65rem;
+  border-radius: 6px;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--geo-border);
+  color: var(--geo-heading-secondary) !important;
+  text-decoration: none !important;
+}
+
+.geo-doi-pill:hover {
+  border-color: var(--geo-accent);
+}
+
+.geo-preprint-card h3 {
+  margin: 0 0 0.45rem 0 !important;
+  font-size: 1.18rem !important;
+  font-weight: 700 !important;
+  color: var(--geo-heading) !important;
+  line-height: 1.38;
+}
+
+.geo-preprint-authors {
+  font-size: 0.86rem;
+  opacity: 0.88;
+  margin-bottom: 0.75rem;
+}
+
+.geo-preprint-card p {
+  font-size: 0.91rem;
+  line-height: 1.65;
+  text-align: justify;
+  text-justify: inter-word;
+  margin-bottom: 0.9rem;
 }
 
 /* Action Buttons */
@@ -256,7 +326,7 @@
 }
 
 .geo-metric-val {
-  font-size: 1.45rem;
+  font-size: 1.4rem;
   font-weight: 800;
   color: var(--geo-heading);
   line-height: 1.2;
@@ -268,7 +338,7 @@
   margin-top: 0.25rem;
 }
 
-/* Academic CV Justified Prose & Bullet Alignment */
+/* Justified Prose & Bullet Alignment (CV & About Pages) */
 .cv-justified p,
 .cv-justified li {
   text-align: justify;
